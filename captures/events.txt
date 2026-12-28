@@ -1,0 +1,56 @@
+LAST SEEN   TYPE      REASON              OBJECT                                  MESSAGE
+16s         Normal    Scheduled           pod/mon-premier-pod                     Successfully assigned tp15/mon-premier-pod to minikube
+15s         Normal    Pulling             pod/mon-premier-pod                     Pulling image "nginx:latest"
+14s         Normal    Created             pod/mon-premier-pod                     Container created
+14s         Normal    Pulled              pod/mon-premier-pod                     Successfully pulled image "nginx:latest" in 1.846s (1.846s including waiting). Image size: 64056696 bytes.
+9s          Warning   Unhealthy           pod/mon-premier-pod                     Readiness probe failed: Get "http://10.244.0.3:80/": dial tcp 10.244.0.3:80: connect: connection refused
+13s         Normal    Started             pod/mon-premier-pod                     Container started
+11s         Normal    Killing             pod/mon-premier-pod                     Stopping container conteneur-nginx
+8s          Normal    Started             pod/deployment-nginx-9f67f6d56-nppjm    Container started
+8s          Normal    Created             pod/deployment-nginx-9f67f6d56-42mvp    Container created
+8s          Normal    SuccessfulCreate    replicaset/deployment-nginx-9f67f6d56   Created pod: deployment-nginx-9f67f6d56-42mvp
+8s          Normal    SuccessfulCreate    replicaset/deployment-nginx-9f67f6d56   Created pod: deployment-nginx-9f67f6d56-8n5n2
+8s          Warning   Unhealthy           pod/deployment-nginx-9f67f6d56-8n5n2    Readiness probe failed: Get "http://10.244.0.5:80/": dial tcp 10.244.0.5:80: connect: connection refused
+8s          Normal    SuccessfulCreate    replicaset/deployment-nginx-9f67f6d56   Created pod: deployment-nginx-9f67f6d56-nppjm
+8s          Normal    Started             pod/deployment-nginx-9f67f6d56-8n5n2    Container started
+8s          Normal    ScalingReplicaSet   deployment/deployment-nginx             Scaled up replica set deployment-nginx-9f67f6d56 from 0 to 3
+8s          Normal    Pulled              pod/deployment-nginx-9f67f6d56-42mvp    Container image "nginx:latest" already present on machine and can be accessed by the pod
+8s          Normal    Scheduled           pod/deployment-nginx-9f67f6d56-42mvp    Successfully assigned tp15/deployment-nginx-9f67f6d56-42mvp to minikube
+8s          Normal    Started             pod/deployment-nginx-9f67f6d56-42mvp    Container started
+8s          Warning   Unhealthy           pod/deployment-nginx-9f67f6d56-42mvp    Readiness probe failed: Get "http://10.244.0.6:80/": dial tcp 10.244.0.6:80: connect: connection refused
+8s          Normal    Scheduled           pod/deployment-nginx-9f67f6d56-8n5n2    Successfully assigned tp15/deployment-nginx-9f67f6d56-8n5n2 to minikube
+8s          Normal    Pulled              pod/deployment-nginx-9f67f6d56-8n5n2    Container image "nginx:latest" already present on machine and can be accessed by the pod
+8s          Normal    Created             pod/deployment-nginx-9f67f6d56-8n5n2    Container created
+8s          Warning   Unhealthy           pod/deployment-nginx-9f67f6d56-nppjm    Readiness probe failed: Get "http://10.244.0.4:80/": dial tcp 10.244.0.4:80: connect: connection refused
+8s          Normal    Scheduled           pod/deployment-nginx-9f67f6d56-nppjm    Successfully assigned tp15/deployment-nginx-9f67f6d56-nppjm to minikube
+8s          Normal    Pulled              pod/deployment-nginx-9f67f6d56-nppjm    Container image "nginx:latest" already present on machine and can be accessed by the pod
+8s          Normal    Created             pod/deployment-nginx-9f67f6d56-nppjm    Container created
+7s          Normal    ScalingReplicaSet   deployment/deployment-nginx             Scaled up replica set deployment-nginx-9f67f6d56 from 3 to 5
+7s          Normal    SuccessfulCreate    replicaset/deployment-nginx-9f67f6d56   Created pod: deployment-nginx-9f67f6d56-4dqxv
+7s          Warning   Unhealthy           pod/deployment-nginx-9f67f6d56-4dqxv    Readiness probe failed: Get "http://10.244.0.8:80/": dial tcp 10.244.0.8:80: connect: connection refused
+7s          Normal    Scheduled           pod/deployment-nginx-9f67f6d56-qh28n    Successfully assigned tp15/deployment-nginx-9f67f6d56-qh28n to minikube
+7s          Normal    Pulled              pod/deployment-nginx-9f67f6d56-qh28n    Container image "nginx:latest" already present on machine and can be accessed by the pod
+7s          Normal    Created             pod/deployment-nginx-9f67f6d56-qh28n    Container created
+7s          Normal    Started             pod/deployment-nginx-9f67f6d56-qh28n    Container started
+7s          Warning   Unhealthy           pod/deployment-nginx-9f67f6d56-qh28n    Readiness probe failed: Get "http://10.244.0.7:80/": dial tcp 10.244.0.7:80: connect: connection refused
+7s          Normal    Started             pod/deployment-nginx-9f67f6d56-4dqxv    Container started
+7s          Normal    Created             pod/deployment-nginx-9f67f6d56-4dqxv    Container created
+7s          Normal    Pulled              pod/deployment-nginx-9f67f6d56-4dqxv    Container image "nginx:latest" already present on machine and can be accessed by the pod
+7s          Normal    Scheduled           pod/deployment-nginx-9f67f6d56-4dqxv    Successfully assigned tp15/deployment-nginx-9f67f6d56-4dqxv to minikube
+7s          Normal    SuccessfulCreate    replicaset/deployment-nginx-9f67f6d56   Created pod: deployment-nginx-9f67f6d56-qh28n
+6s          Normal    SuccessfulDelete    replicaset/deployment-nginx-9f67f6d56   Deleted pod: deployment-nginx-9f67f6d56-nppjm
+6s          Normal    SuccessfulDelete    replicaset/deployment-nginx-9f67f6d56   Deleted pod: deployment-nginx-9f67f6d56-4dqxv
+6s          Normal    SuccessfulDelete    replicaset/deployment-nginx-9f67f6d56   Deleted pod: deployment-nginx-9f67f6d56-qh28n
+6s          Normal    SuccessfulDelete    replicaset/deployment-nginx-9f67f6d56   Deleted pod: deployment-nginx-9f67f6d56-8n5n2
+6s          Normal    ScalingReplicaSet   deployment/deployment-nginx             Scaled down replica set deployment-nginx-9f67f6d56 from 5 to 1
+5s          Normal    Killing             pod/deployment-nginx-9f67f6d56-nppjm    Stopping container conteneur-nginx
+5s          Normal    Killing             pod/deployment-nginx-9f67f6d56-8n5n2    Stopping container conteneur-nginx
+4s          Normal    Killing             pod/deployment-nginx-9f67f6d56-qh28n    Stopping container conteneur-nginx
+4s          Normal    Killing             pod/deployment-nginx-9f67f6d56-4dqxv    Stopping container conteneur-nginx
+2s          Normal    Scheduled           pod/deployment-nginx-9f67f6d56-hj9dx    Successfully assigned tp15/deployment-nginx-9f67f6d56-hj9dx to minikube
+2s          Normal    SuccessfulCreate    replicaset/deployment-nginx-9f67f6d56   Created pod: deployment-nginx-9f67f6d56-hj9dx
+2s          Normal    Killing             pod/deployment-nginx-9f67f6d56-42mvp    Stopping container conteneur-nginx
+1s          Warning   Unhealthy           pod/deployment-nginx-9f67f6d56-hj9dx    Readiness probe failed: Get "http://10.244.0.9:80/": dial tcp 10.244.0.9:80: connect: connection refused
+1s          Normal    Pulled              pod/deployment-nginx-9f67f6d56-hj9dx    Container image "nginx:latest" already present on machine and can be accessed by the pod
+1s          Normal    Created             pod/deployment-nginx-9f67f6d56-hj9dx    Container created
+1s          Normal    Started             pod/deployment-nginx-9f67f6d56-hj9dx    Container started

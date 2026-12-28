@@ -1,0 +1,56 @@
+minikube version: v1.39.0
+commit: 7a9f6a841470a207de8cf4bafcccee0969d8ba10
+Kubernetes control plane is running at https://192.168.49.2:8443
+CoreDNS is running at https://192.168.49.2:8443/api/v1/namespaces/kube-system/services/kube-dns:dns/proxy
+
+To further debug and diagnose cluster problems, use 'kubectl cluster-info dump'.
+NAME       STATUS   ROLES           AGE   VERSION
+minikube   Ready    control-plane   30s   v1.37.0
+namespace/tp15 created
+pod/mon-premier-pod created
+pod/mon-premier-pod condition met
+NAME              READY   STATUS    RESTARTS   AGE
+mon-premier-pod   1/1     Running   0          3s
+<title>Welcome to nginx!</title>
+<h1>Welcome to nginx!</h1>
+pod "mon-premier-pod" deleted from tp15 namespace
+deployment.apps/deployment-nginx created
+Waiting for deployment "deployment-nginx" rollout to finish: 0 of 3 updated replicas are available...
+Waiting for deployment "deployment-nginx" rollout to finish: 1 of 3 updated replicas are available...
+Waiting for deployment "deployment-nginx" rollout to finish: 2 of 3 updated replicas are available...
+deployment "deployment-nginx" successfully rolled out
+NAME               READY   UP-TO-DATE   AVAILABLE   AGE
+deployment-nginx   3/3     3            3           1s
+NAME                               READY   STATUS    RESTARTS   AGE
+deployment-nginx-9f67f6d56-42mvp   1/1     Running   0          1s
+deployment-nginx-9f67f6d56-8n5n2   1/1     Running   0          1s
+deployment-nginx-9f67f6d56-nppjm   1/1     Running   0          1s
+deployment.apps/deployment-nginx scaled
+Waiting for deployment "deployment-nginx" rollout to finish: 3 of 5 updated replicas are available...
+Waiting for deployment "deployment-nginx" rollout to finish: 4 of 5 updated replicas are available...
+deployment "deployment-nginx" successfully rolled out
+NAME               READY   UP-TO-DATE   AVAILABLE   AGE
+deployment-nginx   5/5     5            5           2s
+NAME                               READY   STATUS    RESTARTS   AGE
+deployment-nginx-9f67f6d56-42mvp   1/1     Running   0          2s
+deployment-nginx-9f67f6d56-4dqxv   1/1     Running   0          1s
+deployment-nginx-9f67f6d56-8n5n2   1/1     Running   0          2s
+deployment-nginx-9f67f6d56-nppjm   1/1     Running   0          2s
+deployment-nginx-9f67f6d56-qh28n   1/1     Running   0          1s
+deployment.apps/deployment-nginx scaled
+deployment "deployment-nginx" successfully rolled out
+NAME               READY   UP-TO-DATE   AVAILABLE   AGE
+deployment-nginx   1/1     1            1           6s
+NAME                               READY   STATUS    RESTARTS   AGE
+deployment-nginx-9f67f6d56-42mvp   1/1     Running   0          6s
+pod "deployment-nginx-9f67f6d56-42mvp" deleted from tp15 namespace
+Waiting for deployment "deployment-nginx" rollout to finish: 0 of 1 updated replicas are available...
+deployment "deployment-nginx" successfully rolled out
+NAME               READY   UP-TO-DATE   AVAILABLE   AGE
+deployment-nginx   1/1     1            1           8s
+NAME                               READY   STATUS    RESTARTS   AGE
+deployment-nginx-9f67f6d56-hj9dx   1/1     Running   0          2s
+deployment-nginx-9f67f6d56-42mvp -> deployment-nginx-9f67f6d56-hj9dx
+<title>Welcome to nginx!</title>
+<h1>Welcome to nginx!</h1>
+namespace "tp15" deleted

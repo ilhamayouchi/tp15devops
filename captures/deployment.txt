@@ -1,0 +1,36 @@
+Name:                   deployment-nginx
+Namespace:              tp15
+CreationTimestamp:      Mon, 28 Dec 2026 14:09:24 +0000
+Labels:                 app=nginx
+Annotations:            deployment.kubernetes.io/revision: 1
+Selector:               app=nginx
+Replicas:               1 desired | 1 updated | 1 total | 1 available | 0 unavailable
+StrategyType:           RollingUpdate
+MinReadySeconds:        0
+RollingUpdateStrategy:  25% max unavailable, 25% max surge
+Pod Template:
+  Labels:  app=nginx
+  Containers:
+   conteneur-nginx:
+    Image:         nginx:latest
+    Port:          80/TCP
+    Host Port:     0/TCP
+    Readiness:     http-get http://:80/ delay=0s timeout=1s period=2s successThreshold=1 failureThreshold=3
+    Environment:   <none>
+    Mounts:        <none>
+  Volumes:         <none>
+  Node-Selectors:  <none>
+  Tolerations:     <none>
+Conditions:
+  Type           Status  Reason
+  ----           ------  ------
+  Progressing    True    NewReplicaSetAvailable
+  Available      True    MinimumReplicasAvailable
+OldReplicaSets:  <none>
+NewReplicaSet:   deployment-nginx-9f67f6d56 (1/1 replicas created)
+Events:
+  Type    Reason             Age   From                   Message
+  ----    ------             ----  ----                   -------
+  Normal  ScalingReplicaSet  8s    deployment-controller  Scaled up replica set deployment-nginx-9f67f6d56 from 0 to 3
+  Normal  ScalingReplicaSet  7s    deployment-controller  Scaled up replica set deployment-nginx-9f67f6d56 from 3 to 5
+  Normal  ScalingReplicaSet  6s    deployment-controller  Scaled down replica set deployment-nginx-9f67f6d56 from 5 to 1

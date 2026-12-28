@@ -1,0 +1,87 @@
+Name:               minikube
+Roles:              control-plane
+Labels:             beta.kubernetes.io/arch=amd64
+                    beta.kubernetes.io/os=linux
+                    kubernetes.io/arch=amd64
+                    kubernetes.io/hostname=minikube
+                    kubernetes.io/os=linux
+                    minikube.k8s.io/commit=7a9f6a841470a207de8cf4bafcccee0969d8ba10
+                    minikube.k8s.io/name=minikube
+                    minikube.k8s.io/primary=true
+                    minikube.k8s.io/updated_at=2026_12_28T14_08_49_0700
+                    minikube.k8s.io/version=v1.39.0
+                    node-role.kubernetes.io/control-plane=
+                    node.kubernetes.io/exclude-from-external-load-balancers=
+Annotations:        node.alpha.kubernetes.io/ttl: 0
+                    volumes.kubernetes.io/controller-managed-attach-detach: true
+CreationTimestamp:  Mon, 28 Dec 2026 14:08:46 +0000
+Taints:             <none>
+Unschedulable:      false
+Lease:
+  HolderIdentity:  minikube
+  AcquireTime:     <unset>
+  RenewTime:       Mon, 28 Dec 2026 14:09:08 +0000
+Conditions:
+  Type             Status  LastHeartbeatTime                 LastTransitionTime                Reason                       Message
+  ----             ------  -----------------                 ------------------                ------                       -------
+  MemoryPressure   False   Mon, 28 Dec 2026 14:09:06 +0000   Mon, 28 Dec 2026 14:08:44 +0000   KubeletHasSufficientMemory   kubelet has sufficient memory available
+  DiskPressure     False   Mon, 28 Dec 2026 14:09:06 +0000   Mon, 28 Dec 2026 14:08:44 +0000   KubeletHasNoDiskPressure     kubelet has no disk pressure
+  PIDPressure      False   Mon, 28 Dec 2026 14:09:06 +0000   Mon, 28 Dec 2026 14:08:44 +0000   KubeletHasSufficientPID      kubelet has sufficient PID available
+  Ready            True    Mon, 28 Dec 2026 14:09:06 +0000   Mon, 28 Dec 2026 14:09:06 +0000   KubeletReady                 kubelet is posting ready status
+Addresses:
+  InternalIP:  192.168.49.2
+  Hostname:    minikube
+Capacity:
+  cpu:                4
+  ephemeral-storage:  154993672192
+  hugepages-1Gi:      0
+  hugepages-2Mi:      0
+  memory:             16366600Ki
+  pods:               110
+Allocatable:
+  cpu:                4
+  ephemeral-storage:  154993672192
+  hugepages-1Gi:      0
+  hugepages-2Mi:      0
+  memory:             16366600Ki
+  pods:               110
+System Info:
+  Machine ID:                 b7566eefbea02b7ce85821e86a97158b
+  System UUID:                3e63da13-3fb5-456f-accd-c9aaa365b01d
+  Boot ID:                    0ceee020-a505-48a3-9e5b-e9176f2f9f6b
+  Kernel Version:             7.0.0-1024-azure
+  OS Image:                   Debian GNU/Linux 12 (bookworm)
+  Operating System:           linux
+  Architecture:               amd64
+  Container Runtime Version:  containerd://2.3.4
+  Kubelet Version:            v1.37.0
+PodCIDR:                      10.244.0.0/24
+PodCIDRs:                     10.244.0.0/24
+Non-terminated Pods:          (8 in total)
+  Namespace                   Name                                CPU Requests  CPU Limits  Memory Requests  Memory Limits  Age
+  ---------                   ----                                ------------  ----------  ---------------  -------------  ---
+  kube-system                 coredns-559f6c778d-qmq8w            100m (2%)     0 (0%)      70Mi (0%)        170Mi (1%)     22s
+  kube-system                 etcd-minikube                       100m (2%)     0 (0%)      100Mi (0%)       0 (0%)         28s
+  kube-system                 kindnet-kzxkh                       100m (2%)     100m (2%)   50Mi (0%)        50Mi (0%)      22s
+  kube-system                 kube-apiserver-minikube             250m (6%)     0 (0%)      0 (0%)           0 (0%)         28s
+  kube-system                 kube-controller-manager-minikube    200m (5%)     0 (0%)      0 (0%)           0 (0%)         28s
+  kube-system                 kube-proxy-75lq5                    0 (0%)        0 (0%)      0 (0%)           0 (0%)         22s
+  kube-system                 kube-scheduler-minikube             100m (2%)     0 (0%)      0 (0%)           0 (0%)         28s
+  kube-system                 storage-provisioner                 0 (0%)        0 (0%)      0 (0%)           0 (0%)         21s
+Allocated resources:
+  (Total limits may be over 100 percent, i.e., overcommitted.)
+  Resource           Requests    Limits
+  --------           --------    ------
+  cpu                850m (21%)  100m (2%)
+  memory             220Mi (1%)  220Mi (1%)
+  ephemeral-storage  0 (0%)      0 (0%)
+  hugepages-1Gi      0 (0%)      0 (0%)
+  hugepages-2Mi      0 (0%)      0 (0%)
+Events:
+  Type    Reason                   Age   From             Message
+  ----    ------                   ----  ----             -------
+  Normal  NodeHasSufficientMemory  28s   kubelet          Node minikube status is now: NodeHasSufficientMemory
+  Normal  NodeHasNoDiskPressure    28s   kubelet          Node minikube status is now: NodeHasNoDiskPressure
+  Normal  NodeHasSufficientPID     28s   kubelet          Node minikube status is now: NodeHasSufficientPID
+  Normal  RegisteredNode           23s   node-controller  Node minikube event: Registered Node minikube in Controller
+  Normal  NodeReady                10s   kubelet          Node minikube status is now: NodeReady
