@@ -1,4 +1,4 @@
-# TP 15 DevOps — Kubernetes avec Minikube
+# TP 15 DevOps :Introduction à Kubernetes : Pods, Deployments et Services
 
 Docker fournit le pilote utilisé par Minikube pour créer le cluster. Kubernetes déploie Nginx et maintient le nombre demandé de Pods grâce au Deployment et à son ReplicaSet.
 
