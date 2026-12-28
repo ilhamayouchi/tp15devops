@@ -1,0 +1,27 @@
+name: Kubernetes Minikube
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ['README.md', 'captures/**']
+permissions:
+  contents: read
+jobs:
+  nginx:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: medyagh/setup-minikube@latest
+        with:
+          driver: docker
+      - name: Tester le Pod et le Deployment
+        run: |
+          set -o pipefail
+          mkdir captures
+          bash test.sh | tee captures/verification.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: captures
+          path: captures/
